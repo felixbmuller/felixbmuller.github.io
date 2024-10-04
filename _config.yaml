@@ -1,7 +1,7 @@
-title: Felix B. Mueller  # Add a space after the period
+title: Felix B Mueller  # Add a space after the period
 
-#logo: 1.png # Use a relative path to logo image 
+logo: profile.jpg # Use a relative path to logo image 
 
-description: Felix B Mueller's personal website
+description: Machine Learning PhD student at University of Goettingen, Germany. Focusing on Computer Vision and Self-Supervised Pretraining 
 
 theme: jekyll-theme-minimal 
